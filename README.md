@@ -145,6 +145,8 @@ O Project Zohar é um projeto separado, sem ligação com esta tradução, e tam
 **Para atualizar**, adicione o `xs1-ptbr.zpk` novo do mesmo jeito e escolha **Replace**. **Para voltar ao inglês**,
 desative o mod na mesma tela (com a ISO original).
 
+- **Vídeos com imagem melhor (opcional):** em **Settings** → **Graphics** → **Movies**, use *FMV chroma smoothing* = On,
+  *FMV deblocking* = Light e *FMV scaling* = Lanczos.
 - **Saves do PCSX2:** em **Settings** → **Saves** → **Import and export saves**, escolha o seu cartão de memória.
 - **O que fica em inglês no Project Zohar:** a palavra OPTIONS da tela de título e a pergunta "Would you like to save?" na passagem de capítulo, que fazem parte do programa dele.
 
