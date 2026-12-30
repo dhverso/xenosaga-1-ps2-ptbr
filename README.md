@@ -136,8 +136,7 @@ O Project Zohar é um projeto separado, sem ligação com esta tradução, e tam
    - **`..._ProjectZohar_Completo.zip`**: a ISO americana **original**. É o caminho mais simples, com caixa preta na legenda dos
      filmes.
    - **`..._ProjectZohar_ISO_PTBR.zip`**: a ISO traduzida com o patch desta página. Dá mais trabalho, mas a legenda fica
-     normal, sem caixa. O Project
-     Zohar pode avisar que não conhece essa ISO ("untested"); é normal.
+     normal, sem caixa. O Project Zohar pode avisar que não conhece essa ISO ("untested"); é normal.
 3. Abra **Mods** e escolha a aba do **Episode I**.
 4. Escolha **Add a mod** → **Add mod pack (.zpk)...** e selecione o `xs1-ptbr.zpk`. O mod já entra ativado.
 5. Volte e clique em **Play**.
