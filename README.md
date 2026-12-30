@@ -21,12 +21,10 @@ minijogos e imagens com texto em português.
 
 | | |
 |---|---|
-| ![Tela de título](imagens/fotos/01b.jpg) | ![O começo, no Quênia](imagens/fotos/02.jpg) |
+| ![Tela de título](imagens/fotos/titulo.jpg) | ![O começo, no Quênia](imagens/fotos/legenda.jpg) |
 | Tela de título | O começo, no Quênia |
-| ![A Shion no experimento da KOS-MOS](imagens/fotos/03.jpg) | ![Menu principal](imagens/fotos/04.jpg) |
-| A Shion no experimento da KOS-MOS | Menu principal |
-| ![Batalha](imagens/fotos/05.jpg) | ![E-mail no terminal](imagens/fotos/06.jpg) |
-| Batalha | E-mail no terminal |
+| ![Menu principal](imagens/fotos/menu.jpg) | ![Batalha](imagens/fotos/luta.jpg) |
+| Menu principal | Batalha |
 
 ## 📥 Download
 
