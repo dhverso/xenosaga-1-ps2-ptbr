@@ -40,7 +40,7 @@ minijogos e imagens com texto em português.
 | Project Zohar (PC), com a **nossa** ISO | `XS1_PTBR_(versão)_ProjectZohar_ISO_PTBR.zip` | Mod `xs1-ptbr.zpk`. A legenda já está no vídeo, sem caixa preta |
 
 No PCSX2 e no PlayStation 2, o programa do jogo (`SLUS_204.69`) muda nos textos. Por isso, **o RetroAchievements não
-reconhece a ISO traduzida**.
+reconhece a ISO traduzida**. No Project Zohar, as conquistas funcionam também com a ISO traduzida.
 
 Como instalar: veja **💾 Instalação** abaixo.
 
