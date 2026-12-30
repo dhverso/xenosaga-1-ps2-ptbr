@@ -35,16 +35,12 @@ minijogos e imagens com texto em português.
 
 | Onde você joga | Arquivo | O que vem dentro |
 |---|---|---|
-| PCSX2 ou PlayStation 2 | `XS1_PTBR_(versão).zip` | Patches xdelta, em duas versões (veja abaixo) |
+| PCSX2 ou PlayStation 2 | `XS1_PTBR_(versão).zip` | Patches xdelta |
 | Project Zohar (PC), com a ISO **original** | `XS1_PTBR_(versão)_ProjectZohar_Completo.zip` | Mod `xs1-ptbr.zpk`. Nos filmes, a legenda fica numa caixa preta, que cobre a inglesa |
 | Project Zohar (PC), com a **nossa** ISO | `XS1_PTBR_(versão)_ProjectZohar_ISO_PTBR.zip` | Mod `xs1-ptbr.zpk`. A legenda já está no vídeo, sem caixa preta |
 
-**No PCSX2 e no PlayStation 2 há duas versões do patch.** Use só uma delas:
-
-| Versão | Para quem | Diferença |
-|---|---|---|
-| **Completa** | quem quer tudo em português | O programa do jogo (`SLUS_204.69`) muda só nos textos, por isso o RetroAchievements não reconhece o jogo. |
-| **RetroAchievements** | quem quer as conquistas | O programa do jogo fica igual ao original. Os menus, a tela de salvar e a pausa ficam em inglês. História, filmes, batalha, cartas e cassino ficam em português. |
+No PCSX2 e no PlayStation 2, o programa do jogo (`SLUS_204.69`) muda nos textos. Por isso, **o RetroAchievements não
+reconhece a ISO traduzida**.
 
 Como instalar: veja **💾 Instalação** abaixo.
 
@@ -104,13 +100,13 @@ Você precisa da sua **própria ISO** da versão americana (NTSC-U). **Este proj
 
 1. Baixe o `XS1_PTBR_(versão).zip` na página de [Releases](../../releases) e descompacte.
 2. **Faça uma cópia** da sua ISO original.
-3. Escolha a versão (**Completa** ou **RetroAchievements**) e aplique o patch:
+3. Aplique o patch:
    - **🪟 Windows:** abra o [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher). Em *Original file*,
      escolha a **cópia** da ISO; em *XDelta patch*, o arquivo `.xdelta`. Depois clique em *Apply patch*.
      O Delta Patcher grava o resultado **por cima** do arquivo escolhido, por isso use a cópia.
-   - **🐧 Linux/macOS** (na outra versão, troque `Completa` por `RetroAchievements`):
+   - **🐧 Linux/macOS:**
      ```
-     xdelta3 -d -s "Xenosaga Episode I - Der Wille zur Macht (USA).iso" XS1_PTBR_Completa.xdelta XS1_PTBR.iso
+     xdelta3 -d -s "Xenosaga Episode I - Der Wille zur Macht (USA).iso" XS1_PTBR.xdelta XS1_PTBR.iso
      ```
 4. (Opcional) Confira a ISO traduzida com os códigos do `LEIA-ME.txt`.
 5. Abra a ISO traduzida no emulador (PCSX2, por exemplo) ou no console. Saves do jogo em inglês funcionam normalmente.
@@ -137,8 +133,10 @@ O Project Zohar é um projeto separado, sem ligação com esta tradução, e tam
 1. Baixe o [Project Zohar](https://github.com/OpokXeno/project-zohar/releases) e **um** dos dois zips, na página de
    [Releases](../../releases). Descompacte os dois downloads.
 2. Abra o Project Zohar, escolha o **Episode I** e converta a ISO certa para o zip que você baixou:
-   - **`..._ProjectZohar_Completo.zip`**: a ISO americana **original**. É o caminho mais simples.
-   - **`..._ProjectZohar_ISO_PTBR.zip`**: a ISO traduzida com o patch **RetroAchievements** desta página. O Project
+   - **`..._ProjectZohar_Completo.zip`**: a ISO americana **original**. É o caminho mais simples, com caixa preta na legenda dos
+     filmes.
+   - **`..._ProjectZohar_ISO_PTBR.zip`**: a ISO traduzida com o patch desta página. Dá mais trabalho, mas a legenda fica
+     normal, sem caixa. O Project
      Zohar pode avisar que não conhece essa ISO ("untested"); é normal.
 3. Abra **Mods** e escolha a aba do **Episode I**.
 4. Escolha **Add a mod** → **Add mod pack (.zpk)...** e selecione o `xs1-ptbr.zpk`. O mod já entra ativado.
@@ -153,7 +151,7 @@ desative o mod na mesma tela (com a ISO original).
 ## 🔒 Segurança
 
 - Baixe os patches e o mod **só pela página de [Releases](../../releases) deste repositório**.
-- Confira os arquivos com o `SHA256SUMS.txt` de cada zip (Windows: `certutil -hashfile XS1_PTBR_Completa.xdelta SHA256`;
+- Confira os arquivos com o `SHA256SUMS.txt` de cada zip (Windows: `certutil -hashfile XS1_PTBR.xdelta SHA256`;
   Linux/macOS: `sha256sum -c SHA256SUMS.txt`).
 - Faça backup do seu cartão de memória antes de jogar (no PCSX2, o `Mcd001.ps2` da pasta `memcards`).
 
@@ -163,7 +161,6 @@ desative o mod na mesma tela (com a ISO original).
 |---|---|
 | O Delta Patcher dá erro de checksum ou "source file" | A ISO não é a americana original 1:1 (ou já foi traduzida antes). Confira o CRC32/SHA-1 da tabela acima. |
 | Textos misturados (parte em inglês, parte em português) depois de atualizar | Você carregou um *save state* feito com a versão anterior. Reinicie o jogo e continue pelo save do cartão de memória. |
-| PCSX2: menus em inglês | Você usou o patch **RetroAchievements**. Para ter tudo em português, use o **Completa** na ISO original. |
 | Project Zohar: legenda em inglês nos filmes | Você converteu a ISO original e instalou o mod do zip `ISO_PTBR`. Use o do zip `Completo`. |
 | Project Zohar: caixa preta em cima da legenda em português | Você converteu a nossa ISO e instalou o mod do zip `Completo`. Use o do zip `ISO_PTBR`. |
 | Project Zohar: o jogo abre em inglês | Confira em **Mods**, na aba do Episode I, se o mod está na lista **Enabled**. |
