@@ -30,12 +30,12 @@ minijogos e imagens com texto em português.
 
 ## 📥 Download
 
-**[⬇️ Baixar a tradução](../../releases/latest)** (página da versão mais recente). São três arquivos, cada um com um guia
+**[⬇️ Baixar a tradução](../../releases/latest)** (página da versão mais recente). São três opções, cada uma com um guia
 `LEIA-ME.txt`. Baixe só o de onde você joga:
 
 | Onde você joga | Arquivo | O que vem dentro |
 |---|---|---|
-| PCSX2 ou PlayStation 2 | `XS1_PTBR_(versão).zip` | Patches xdelta |
+| PCSX2 ou PlayStation 2 | `XS1_PTBR_(versão)_Parte1.zip` **e** `XS1_PTBR_(versão)_Parte2.zip` | Patch xdelta em duas partes, porque é grande. Baixe as duas |
 | Project Zohar (PC), com a ISO **original** | `XS1_PTBR_(versão)_ProjectZohar_Completo.zip` | Mod `xs1-ptbr.zpk`. Nos filmes, a legenda fica numa caixa preta, que cobre a inglesa |
 | Project Zohar (PC), com a **nossa** ISO | `XS1_PTBR_(versão)_ProjectZohar_ISO_PTBR.zip` | Mod `xs1-ptbr.zpk`. A legenda já está no vídeo, sem caixa preta |
 
@@ -98,15 +98,16 @@ Você precisa da sua **própria ISO** da versão americana (NTSC-U). **Este proj
 
 ### 🎮 PCSX2 ou PlayStation 2
 
-1. Baixe o `XS1_PTBR_(versão).zip` na página de [Releases](../../releases) e descompacte.
+1. Baixe **os dois zips** `XS1_PTBR_(versão)_Parte1.zip` e `XS1_PTBR_(versão)_Parte2.zip` na página de [Releases](../../releases) e descompacte.
 2. **Faça uma cópia** da sua ISO original.
-3. Aplique o patch:
+3. Aplique as duas partes do patch, primeiro a 1 e depois a 2:
    - **🪟 Windows:** abra o [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher). Em *Original file*,
-     escolha a **cópia** da ISO; em *XDelta patch*, o arquivo `.xdelta`. Depois clique em *Apply patch*.
+     escolha a **cópia** da ISO; em *XDelta patch*, o `XS1_PTBR_Parte1.xdelta`. Clique em *Apply patch*, espere terminar e faça o mesmo com o `XS1_PTBR_Parte2.xdelta`, na mesma ISO.
      O Delta Patcher grava o resultado **por cima** do arquivo escolhido, por isso use a cópia.
    - **🐧 Linux/macOS:**
      ```
-     xdelta3 -d -s "Xenosaga Episode I - Der Wille zur Macht (USA).iso" XS1_PTBR.xdelta XS1_PTBR.iso
+     xdelta3 -d -s "Xenosaga Episode I - Der Wille zur Macht (USA).iso" XS1_PTBR_Parte1.xdelta meio.iso
+     xdelta3 -d -s meio.iso XS1_PTBR_Parte2.xdelta XS1_PTBR.iso
      ```
 4. (Opcional) Confira a ISO traduzida com os códigos do `LEIA-ME.txt`.
 5. Abra a ISO traduzida no emulador (PCSX2, por exemplo) ou no console. Saves do jogo em inglês funcionam normalmente.
@@ -152,7 +153,7 @@ desative o mod na mesma tela (com a ISO original).
 ## 🔒 Segurança
 
 - Baixe os patches e o mod **só pela página de [Releases](../../releases) deste repositório**.
-- Confira os arquivos com o `SHA256SUMS.txt` de cada zip (Windows: `certutil -hashfile XS1_PTBR.xdelta SHA256`;
+- Confira os arquivos com o `SHA256SUMS.txt` de cada zip (Windows: `certutil -hashfile XS1_PTBR_Parte1.xdelta SHA256`;
   Linux/macOS: `sha256sum -c SHA256SUMS.txt`).
 - Faça backup do seu cartão de memória antes de jogar (no PCSX2, o `Mcd001.ps2` da pasta `memcards`).
 
@@ -160,7 +161,7 @@ desative o mod na mesma tela (com a ISO original).
 
 | Sintoma | Causa provável |
 |---|---|
-| O Delta Patcher dá erro de checksum ou "source file" | A ISO não é a americana original 1:1 (ou já foi traduzida antes). Confira o CRC32/SHA-1 da tabela acima. |
+| O Delta Patcher dá erro de checksum ou "source file" | A ISO não é a americana original 1:1 (ou já foi traduzida antes), ou a Parte 2 foi aplicada antes da Parte 1. Confira o CRC32/SHA-1 da tabela acima. |
 | Textos misturados (parte em inglês, parte em português) depois de atualizar | Você carregou um *save state* feito com a versão anterior. Reinicie o jogo e continue pelo save do cartão de memória. |
 | Project Zohar: legenda em inglês nos filmes | Você converteu a ISO original e instalou o mod do zip `ISO_PTBR`. Use o do zip `Completo`. |
 | Project Zohar: caixa preta em cima da legenda em português | Você converteu a nossa ISO e instalou o mod do zip `Completo`. Use o do zip `ISO_PTBR`. |
