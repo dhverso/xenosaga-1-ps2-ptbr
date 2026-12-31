@@ -23,7 +23,7 @@ minijogos e imagens com texto em português.
 |---|---|
 | ![Tela de título](imagens/fotos/titulo.jpg) | ![O começo, no Quênia](imagens/fotos/legenda.jpg) |
 | Tela de título | O começo, no Quênia |
-| ![Menu principal](imagens/fotos/menu2.jpg) | ![Batalha](imagens/fotos/luta2.jpg) |
+| ![Menu principal](imagens/fotos/menu3.jpg) | ![Batalha](imagens/fotos/luta3.jpg) |
 | Menu principal | Batalha |
 
 ## 📥 Download
